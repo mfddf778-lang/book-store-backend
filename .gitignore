@@ -1,8 +1,10 @@
 # Node
 node_modules/
 npm-debug.log*
+# ignore local env files but allow .env.example
 .env
-.env.*
+.env.local
+.env.*.local
 .DS_Store
 logs
 *.log

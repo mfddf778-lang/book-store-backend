@@ -1,0 +1,30 @@
+{
+  "name": "book-store-backend",
+  "version": "1.0.0",
+  "description": "Backend for Book Store project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"No tests\" && exit 0",
+    "lint": "eslint . --ext .js || true"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<USERNAME>/<REPO>.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

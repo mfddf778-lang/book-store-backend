@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+logs
+*.log
+.pnpm-debug.log
+coverage/
+
+# VSCode
+.vscode/
+
+# OS files
+Thumbs.db
+
+# Build
+dist/
+
+# Lockfiles (optional)
+# package-lock.json
